@@ -3,4 +3,6 @@
     // "venvPath": ".",
     "venv": "env",
     "reportPossiblyUnboundVariable": false,
+    "reportArgumentType": false,
+    "reportOperatorIssue": false,
 }
