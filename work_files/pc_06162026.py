@@ -95,7 +95,7 @@ y = y.real
 
 # np.save("average_igm", y)
 
-resolution = 3 * c * 100
+resolution = .05 * c * 100
 factor = resolution / 100e6
 center = ppifg // 2
 window = int(ppifg // factor)
@@ -110,7 +110,7 @@ nu_rf_a = rfftfreq(window, 1 / 100e6)
 nu_opt_a = nu_rf_a * ppifg
 
 fig, ax = plt.subplots(1, 1)
-# plt.plot(nu_opt / c / 100, abs(ft))
+plt.plot(nu_opt / c / 100, abs(ft), ".", markersize=.5, alpha=0.5)
 ax.plot(nu_opt_a / c / 100, abs(ft_a))
 ax.set_xlabel("wavenumber ($cm^{-1}$)")
 fig.tight_layout()
