@@ -163,7 +163,7 @@ def phase_correct(data_dc, ppifg_output, ref=None, ax=None):
 
         igm_avg = (igm_avg * n + igm_final) / (n + 1)
 
-        window_plot = (idx[-1] - idx[0]) * 5
+        window_plot = (idx[-1] - idx[0]) * 10
         ax.plot(igm_final[center - window_plot : center + window_plot].real)
         plt.pause(0.001)
 
